@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="header">
+    <h1>Hardik Kar</h1>
+    <p>First-year B.Tech student. Learning HTML and CSS.</p>
+  </header>
+
+  <nav class="nav">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about" class="box clearfix">
+      <h2>About Me</h2>
+      <div class="photo-wrap">
+        <img src="photo.jpg" alt="Profile photo of Hardik Kar">
+      </div>
+      <p>
+        I am a B.Tech CSE student at KIIT learning Web Dev from Klimbix.
+
+        I am a tech enthusiast and a very non impulsive buyer. I like to research
+
+        about every tech product I like.
+
+        I always stay up to date with the current affairs.
+
+        I really like to see about Football and F1 in my free time.
+      </p>
+    </section>
+
+    <section id="skills" class="box">
+      <h2>My Skills</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>GitHub</li>
+        <li>Problem Solving</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="box">
+      <h2>Contact Me</h2>
+      <form>
+        <label for="name">Your Name</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required><br>
+
+        <label for="email">Email</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required><br>
+
+        <label for="age">Age</label><br>
+        <input type="number" id="age" name="age" placeholder="Enter your age" min="1" max="120" required><br>
+
+        <label for="msg">Message</label><br>
+        <textarea id="msg" name="message" rows="4" placeholder="Write your message" required></textarea><br>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>2026 Hardik Kar</p>
+  </footer>
+</body>
+</html>
